@@ -1,6 +1,6 @@
 # How to install
 
-Check the [prerequisites page](https://github.com/mikeanth-dev/pifetch/wiki/Prerequisites) and ensure all dependencies are in place before installing.
+Check the [prerequisites page](Prerequisites) and ensure all dependencies are in place before installing.
 
 ## Download the precompiled binaries
 
